@@ -1,14 +1,21 @@
 # Python virtual environments
-python.practice/
+AI-engineer/
 .venv/
 venv/
+python.practice/
 
 # Python cache
 _pycache_/
 *.pyc
+*.pyo
 
-# Environment variables and secrets
+# Environment variables
 .env
 
-# Log files
-*.log
+# OneDrive temporary files
+~$*
+*.tmp
+*.lnk
+
+# VS Code settings
+.vscode/
